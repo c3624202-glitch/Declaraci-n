@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confesión de San Valentín</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Fondo de video -->
+    <video autoplay muted loop id="background-video">
+      <source src="Luna2.mp4" type="video/mp4" />
+      Tu navegador no soporta videos.
+    </video>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+      <div class="heart-container">
+        <img src="Corazon3.png" alt="Corazón" class="heart" id="heart" />
+        <p>¡Haz clic en el corazón!</p>
+      </div>
+      <div class="confession" id="confession">
+        <h1 data-text="Para ti, mi luna."></h1>
+        <p
+          data-text="He estado pensándolo mucho tiempo, tú eres la razón por la que mis días tienen un sentido y mis noches ya no carecen de luz, por que vos sos la luna que me ilumina. Cada pequeño momento contigo es una vida entera con alguna otra. Tu sonrisita hermosa, tus ojitos lindos, la forma en que te esfuerzas todos los días... todo eso hace que mi corazón lata por vos como nunca lo ha hecho."
+        ></p>
+        <p
+          data-text="Así que, quería que supieras que te amo de verdad. Has hecho que mi vida vuelva a tener sentido, y por eso estoy agradecido. Prometo cuidarte, hacerte sonreír y recordarte cuánto significas para mí y en algún momento ir de viaje vos y yo a todos esos lugares que hemos hablado."
+        ></p>
+        <p data-text="Con amor, tú 'Colochito' jaja 😜"></p>
+      </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="background-music" loop>
+      <source src="Cancion.mp3" type="audio/mp3" />
+      Tu navegador no soporta audio.
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
